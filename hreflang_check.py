@@ -21,7 +21,7 @@ Usage:
     python3 hreflang_check.py https://example.com/
     python3 hreflang_check.py https://example.com/fr/ --json
 
-MIT License. https://github.com/spc-serprank/hreflang-check
+MIT License. https://github.com/seoprocheck/hreflang-check
 """
 from __future__ import annotations
 
@@ -36,7 +36,7 @@ from urllib.error import URLError, HTTPError
 
 __version__ = "1.0.0"
 
-UA = f"hreflang-check/{__version__} (+https://github.com/spc-serprank/hreflang-check)"
+UA = f"hreflang-check/{__version__} (+https://github.com/seoprocheck/hreflang-check)"
 CODE_RE = re.compile(r"^[a-z]{2,3}(-[A-Za-z]{2}|-[A-Za-z]{4})?$")
 # Common mistakes: wrong region/language tokens people reach for.
 KNOWN_BAD = {

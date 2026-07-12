@@ -21,7 +21,7 @@ No API keys. No dependencies — just Python.
 ## Install
 
 ```bash
-git clone https://github.com/spc-serprank/hreflang-check.git
+git clone https://github.com/seoprocheck/hreflang-check.git
 cd hreflang-check
 python3 hreflang_check.py https://example.com/
 ```
@@ -68,4 +68,4 @@ Exit code is non-zero when errors are found — drop it into CI to fail a build 
 
 ## License
 
-MIT © [SEO Pro Check](https://seoprocheck.com) · built by [@spc-serprank](https://github.com/spc-serprank).
+MIT © [SEO Pro Check](https://seoprocheck.com) · built by [@seoprocheck](https://github.com/seoprocheck).
